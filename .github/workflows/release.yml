@@ -23,6 +23,9 @@ jobs:
             target: aarch64
             manylinux: auto
           - os: ubuntu-latest
+            target: riscv64
+            manylinux: auto
+          - os: ubuntu-latest
             target: x86_64
             manylinux: musllinux_1_2
           - os: macos-latest
